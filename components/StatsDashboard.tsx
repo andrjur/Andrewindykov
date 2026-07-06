@@ -39,7 +39,7 @@ export const StatsDashboard: React.FC = () => {
       </div>
 
       {/* Embed of Iframe with dynamic key and cache-busting timestamp to force browser update */}
-      <div className="relative w-full h-[650px] bg-brand-surface rounded-xl border border-brand-primary/10 shadow-inner overflow-hidden">
+      <div className="relative w-full h-[450px] bg-brand-surface rounded-xl border border-brand-primary/10 shadow-inner overflow-hidden">
         <iframe
           key={refreshKey}
           src={`${shareUrl}?_t=${Date.now() + refreshKey}`}
